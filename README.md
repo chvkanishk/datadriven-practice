@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-11-12 |
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Easy | 2026-11-12 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-11-12 |
-| [Rolling Revenue Average](./practice/sql/rolling-revenue-average) | SQL | Hard | 2026-11-10 |
+| [Rolling Revenue Average](./practice/sql/rolling-revenue-average) | SQL | Medium | 2026-11-10 |
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-11-05 |
 | [The Podium Finish](./practice/sql/the-podium-finish) | SQL | Medium | 2026-11-05 |
 | [Top Lessons Each Month](./practice/sql/top-lessons-each-month) | SQL | Hard | 2026-11-04 |
