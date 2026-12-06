@@ -2,7 +2,7 @@
 
 *How long in each job state?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/job_status_duration)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/job_status_duration)
 
 ## How it went
 
