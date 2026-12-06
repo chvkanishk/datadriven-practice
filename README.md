@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Rolling Revenue Average](./practice/sql/rolling-revenue-average) | SQL | Hard | 2026-11-10 |
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-11-05 |
 | [The Podium Finish](./practice/sql/the-podium-finish) | SQL | Medium | 2026-11-05 |
-| [Top Lessons Each Month](./practice/sql/top-lessons-each-month) | SQL | Medium | 2026-11-04 |
+| [Top Lessons Each Month](./practice/sql/top-lessons-each-month) | SQL | Hard | 2026-11-04 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-11-04 |
 | [The Weight of Everything Before](./practice/sql/the-weight-of-everything-before) | SQL | Hard | 2026-11-02 |
 | [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-11-02 |
