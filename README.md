@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Repeat Purchase Window](./practice/sql/repeat-purchase-window) | SQL | Medium | 2026-11-12 |
 | [Longest Gap Between Token Events](./practice/sql/longest-gap-between-token-events) | SQL | Medium | 2026-11-12 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-11-12 |
-| [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Easy | 2026-11-12 |
+| [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-11-12 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-11-12 |
 | [Rolling Revenue Average](./practice/sql/rolling-revenue-average) | SQL | Medium | 2026-11-10 |
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-11-05 |

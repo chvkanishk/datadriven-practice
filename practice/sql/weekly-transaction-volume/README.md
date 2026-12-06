@@ -2,7 +2,7 @@
 
 *Weekly volume. The pulse.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/weekly_transaction_volume)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/weekly_transaction_volume)
 
 ## How it went
 
