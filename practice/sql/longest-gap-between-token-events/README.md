@@ -2,7 +2,7 @@
 
 *The longest gap between token events.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/longest_gap_between_token_events)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/longest_gap_between_token_events)
 
 ## How it went
 
