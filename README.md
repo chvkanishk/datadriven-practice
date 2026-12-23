@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [The Weight of Everything Before](./practice/sql/the-weight-of-everything-before) | SQL | Hard | 2026-11-02 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-02 |
 | [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-11-02 |
-| [Spending Velocity](./practice/sql/spending-velocity) | SQL | Medium | 2026-10-28 |
+| [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-10-28 |
 | [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-10-28 |
 | [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-10-26 |
 | [Third Largest Batch Job](./practice/sql/third-largest-batch-job) | SQL | Easy | 2026-10-21 |
