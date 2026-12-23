@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-11-02 |
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-10-28 |
 | [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-10-28 |
-| [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-10-26 |
+| [Just Below the Top](./practice/sql/just-below-the-top) | SQL | Medium | 2026-10-26 |
 | [Third Largest Batch Job](./practice/sql/third-largest-batch-job) | SQL | Easy | 2026-10-21 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-21 |
 | [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-10-21 |
