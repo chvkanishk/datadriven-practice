@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Merge Counters](./practice/python/merge-counters) | Python | Easy | 2026-11-13 |
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-11-12 |
 | [Longest Gap Between Token Events](./practice/sql/longest-gap-between-token-events) | SQL | Hard | 2026-11-12 |
-| [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-11-12 |
+| [The Back Catalog](./practice/sql/the-back-catalog) | SQL | Easy | 2026-11-12 |
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-11-12 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-11-12 |
 | [Steady Money](./practice/sql/steady-money) | SQL | Medium | 2026-11-10 |
