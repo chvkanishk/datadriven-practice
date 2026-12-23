@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 |---|---|---|---|
 | [Job Status Duration](./practice/sql/job-status-duration) | SQL | Hard | 2026-11-13 |
 | [Merge Counters](./practice/python/merge-counters) | Python | Easy | 2026-11-13 |
-| [Repeat Purchase Window](./practice/sql/repeat-purchase-window) | SQL | Medium | 2026-11-12 |
+| [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-11-12 |
 | [Longest Gap Between Token Events](./practice/sql/longest-gap-between-token-events) | SQL | Hard | 2026-11-12 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-11-12 |
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-11-12 |
