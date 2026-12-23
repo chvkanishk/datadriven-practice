@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-01 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-10-01 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-10-01 |
-| [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-09-30 |
+| [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-09-30 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-09-30 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-30 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-09-30 |
