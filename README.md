@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-10-14 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-10-13 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-10-08 |
-| [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-10-08 |
+| [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-10-08 |
 | [Round and Round They Go](./practice/python/round-and-round-they-go) | Python | Medium | 2026-10-07 |
 | [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-10-07 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-10-07 |
