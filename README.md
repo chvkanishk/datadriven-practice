@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-10-01 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-01 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-10-01 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-10-01 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-10-01 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-09-30 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-09-30 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-30 |
