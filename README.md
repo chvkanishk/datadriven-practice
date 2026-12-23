@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Top Lessons Each Month](./practice/sql/top-lessons-each-month) | SQL | Hard | 2026-11-04 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-11-04 |
 | [The Weight of Everything Before](./practice/sql/the-weight-of-everything-before) | SQL | Hard | 2026-11-02 |
-| [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-11-02 |
+| [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-02 |
 | [Department Running Totals](./practice/sql/department-running-totals) | SQL | Hard | 2026-11-02 |
 | [Spending Velocity](./practice/sql/spending-velocity) | SQL | Medium | 2026-10-28 |
 | [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-10-28 |
