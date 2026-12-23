@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-10-07 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-06 |
 | [The Listeners](./practice/python/the-listeners) | Python | Hard | 2026-10-06 |
-| [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-10-06 |
+| [The Loudest Hour](./practice/python/the-loudest-hour) | Python | Easy | 2026-10-06 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-10-06 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-10-02 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-10-01 |
