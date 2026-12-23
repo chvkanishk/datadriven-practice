@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-10-06 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-10-06 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-10-02 |
-| [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-10-01 |
+| [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-10-01 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-01 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-10-01 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-10-01 |
