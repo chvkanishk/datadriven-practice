@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-10-28 |
 | [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-10-28 |
 | [Just Below the Top](./practice/sql/just-below-the-top) | SQL | Medium | 2026-10-26 |
-| [Third Largest Batch Job](./practice/sql/third-largest-batch-job) | SQL | Easy | 2026-10-21 |
+| [Workers of Their Own](./practice/sql/workers-of-their-own) | SQL | Easy | 2026-10-21 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-21 |
 | [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-10-21 |
 | [Happy Enough](./practice/sql/happy-enough) | SQL | Easy | 2026-10-21 |
