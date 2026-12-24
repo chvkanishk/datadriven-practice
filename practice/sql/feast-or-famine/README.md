@@ -1,8 +1,8 @@
-# Longest Gap Between Token Events
+# Feast or Famine
 
-*The longest gap between token events.*
+*No tokens expired so security got nervous*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/longest_gap_between_token_events)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/feast_or_famine)
 
 ## How it went
 
