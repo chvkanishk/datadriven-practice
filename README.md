@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-02 |
 | [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-11-02 |
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-10-28 |
-| [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-10-28 |
+| [A Long Memory](./practice/sql/a-long-memory) | SQL | Hard | 2026-10-28 |
 | [Just Below the Top](./practice/sql/just-below-the-top) | SQL | Medium | 2026-10-26 |
 | [Workers of Their Own](./practice/sql/workers-of-their-own) | SQL | Easy | 2026-10-21 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-21 |
