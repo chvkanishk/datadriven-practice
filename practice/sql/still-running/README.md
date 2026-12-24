@@ -1,8 +1,8 @@
-# Job Status Duration
+# Still Running
 
-*How long in each job state?*
+*The end time says otherwise*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/job_status_duration)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/still_running)
 
 ## How it went
 
