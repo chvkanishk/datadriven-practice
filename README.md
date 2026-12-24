@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Still Running](./practice/sql/still-running) | SQL | Hard | 2026-11-13 |
-| [Merge Counters](./practice/python/merge-counters) | Python | Easy | 2026-11-13 |
+| [Under Two Roofs](./practice/python/under-two-roofs) | Python | Easy | 2026-11-13 |
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-11-12 |
 | [Longest Gap Between Token Events](./practice/sql/longest-gap-between-token-events) | SQL | Hard | 2026-11-12 |
 | [The Back Catalog](./practice/sql/the-back-catalog) | SQL | Easy | 2026-11-12 |
