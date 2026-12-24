@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [Just Below the Top](./practice/sql/just-below-the-top) | SQL | Medium | 2026-10-26 |
 | [Third Largest Batch Job](./practice/sql/third-largest-batch-job) | SQL | Easy | 2026-10-21 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-21 |
-| [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-10-21 |
+| [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-10-21 |
 | [Happy Enough](./practice/sql/happy-enough) | SQL | Easy | 2026-10-21 |
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-10-14 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-10-14 |
