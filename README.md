@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-09-30 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-30 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-09-30 |
-| [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-09-29 |
+| [Heavy Delivery](./practice/sql/heavy-delivery) | SQL | Easy | 2026-09-29 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-09-29 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-09-29 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-09-29 |
