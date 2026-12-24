@@ -1,8 +1,8 @@
-# Weekly Transaction Volume
+# No Two Weeks Alike
 
-*Weekly volume. The pulse.*
+*One good week fooled the warehouse*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/weekly_transaction_volume)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/no_two_weeks_alike)
 
 ## How it went
 

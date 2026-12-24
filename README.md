@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ocean_salmon_8337), commit
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-11-12 |
 | [Feast or Famine](./practice/sql/feast-or-famine) | SQL | Hard | 2026-11-12 |
 | [The Back Catalog](./practice/sql/the-back-catalog) | SQL | Easy | 2026-11-12 |
-| [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-11-12 |
+| [No Two Weeks Alike](./practice/sql/no-two-weeks-alike) | SQL | Hard | 2026-11-12 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-11-12 |
 | [Steady Money](./practice/sql/steady-money) | SQL | Medium | 2026-11-10 |
 | [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-11-05 |
